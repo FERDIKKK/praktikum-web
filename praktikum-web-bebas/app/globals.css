@@ -1,0 +1,13 @@
+/**
+ * app/globals.css
+ *
+ * @format
+ */
+
+@import "tailwindcss";
+
+html,
+body {
+  background-color: #09090b;
+  color: #000000;
+}
